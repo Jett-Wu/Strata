@@ -1,0 +1,27 @@
+# Local connection profiles and exports
+*.txt
+*.json
+*.env
+.env*
+*.pem
+*.key
+*.pfx
+*.p12
+*.ppk
+.ssh/
+id_ed25519*
+id_ecdsa*
+id_rsa*
+id_dsa*
+known_hosts*
+*.log
+*.user
+*.suo
+*.tmp
+.vs/
+.vscode/
+bin/
+obj/
+__pycache__/
+*.pyc
+Thumbs.db

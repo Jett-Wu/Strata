@@ -1,0 +1,183 @@
+key	zh-CN	zh-TW	en	es	fr	de	pt-BR	ja	ko
+nativeName	简体中文	繁體中文	English	Español	Français	Deutsch	Português (Brasil)	日本語	한국어
+language	语言	語言	Language	Idioma	Langue	Sprache	Idioma	言語	언어
+languageSession	无法保存语言偏好，本次窗口已应用所选语言。	無法儲存語言偏好，此視窗已套用所選語言。	Language changed for this window. The preference could not be saved.	Se cambió el idioma de esta ventana. No se pudo guardar la preferencia.	La langue de cette fenêtre a changé. La préférence n’a pas pu être enregistrée.	Die Sprache dieses Fensters wurde geändert. Die Einstellung konnte nicht gespeichert werden.	O idioma desta janela foi alterado. Não foi possível salvar a preferência.	このウィンドウの言語を変更しました。設定を保存できませんでした。	이 창의 언어를 변경했습니다. 설정을 저장할 수 없습니다.
+system	跟随系统	跟隨系統	System default	Del sistema	Selon le système	Systemvorgabe	Padrão do sistema	システム設定	시스템 설정
+light	浅色	淺色	Light	Claro	Clair	Hell	Claro	ライト	라이트
+dark	深色	深色	Dark	Oscuro	Sombre	Dunkel	Escuro	ダーク	다크
+appTitle	Strata · 实验室服务器监控	Strata · 實驗室伺服器監控	Strata · Lab Server Monitor	Strata · Monitor de servidores del laboratorio	Strata · Supervision des serveurs du laboratoire	Strata · Laborserver-Monitor	Strata · Monitor de servidores do laboratório	Strata · 研究室サーバーモニター	Strata · 연구실 서버 모니터
+workspace	工作区	工作區	Workspace	Espacio de trabajo	Espace de travail	Arbeitsbereich	Área de trabalho	ワークスペース	작업 공간
+switchServer	切换服务器	切換伺服器	Switch server	Cambiar servidor	Changer de serveur	Server wechseln	Trocar servidor	サーバー切替	서버 전환
+settings	连接设置	連線設定	Connection settings	Ajustes de conexión	Paramètres de connexion	Verbindungseinstellungen	Configurar conexão	接続設定	연결 설정
+pause	暂停	暫停	Pause	Pausar	Pause	Pausieren	Pausar	一時停止	일시 정지
+resume	继续	繼續	Resume	Reanudar	Reprendre	Fortsetzen	Retomar	再開	재개
+retry	立即重试	立即重試	Retry now	Reintentar	Réessayer	Erneut versuchen	Tentar de novo	今すぐ再試行	지금 다시 시도
+servers	服务器	伺服器	Servers	Servidores	Serveurs	Server	Servidores	サーバー	서버
+addServer	添加服务器	新增伺服器	Add server	Añadir servidor	Ajouter un serveur	Server hinzufügen	Adicionar servidor	サーバーを追加	서버 추가
+connect	连接服务器	連線到伺服器	Connect	Conectar	Se connecter	Verbinden	Conectar	接続	연결
+editConnection	编辑连接	編輯連線	Edit connection	Editar conexión	Modifier la connexion	Verbindung bearbeiten	Editar conexão	接続を編集	연결 편집
+import	导入配置	匯入設定	Import profiles	Importar perfiles	Importer des profils	Profile importieren	Importar perfis	設定をインポート	설정 가져오기
+export	导出配置	匯出設定	Export profiles	Exportar perfiles	Exporter les profils	Profile exportieren	Exportar perfis	設定をエクスポート	설정 내보내기
+connections	服务器连接	伺服器連線	Connections	Conexiones	Connexions	Verbindungen	Conexões	サーバー接続	서버 연결
+overview	资源总览	資源總覽	Overview	Resumen	Vue d’ensemble	Übersicht	Visão geral	リソース概要	리소스 개요
+welcome	连接第一台服务器	連線到第一台伺服器	Connect your first server	Conecta tu primer servidor	Connectez votre premier serveur	Ersten Server verbinden	Conecte seu primeiro servidor	最初のサーバーに接続	첫 서버에 연결
+welcomeHint	连接后即可查看 GPU、系统资源与实验进程。	連線後即可查看 GPU、系統資源與實驗程序。	Connect to view GPUs, system resources and experiment processes.	Conéctate para ver las GPU, los recursos del sistema y los procesos de tus experimentos.	Suivez les GPU, les ressources système et les processus de vos expériences après connexion.	Nach dem Verbinden sehen Sie GPUs, Systemressourcen und Experimentprozesse.	Conecte-se para ver GPUs, recursos do sistema e processos dos experimentos.	接続すると GPU、システムリソース、実験のプロセスを確認できます。	연결하면 GPU, 시스템 리소스와 실험 프로세스를 확인할 수 있습니다.
+importServers	导入服务器配置	匯入伺服器設定	Import server profiles	Importar perfiles de servidor	Importer des profils de serveur	Serverprofile importieren	Importar perfis de servidor	サーバー設定をインポート	서버 설정 가져오기
+dropHint	拖入 TXT 配置文件或 servers.json，也可以从电脑中选择。	拖入 TXT 設定檔或 servers.json，也可以從電腦中選取。	Drop a TXT profile list or servers.json here, or choose a file.	Arrastra un archivo TXT de perfiles o servers.json aquí, o elige un archivo.	Déposez un fichier TXT de profils ou servers.json ici, ou choisissez un fichier.	TXT-Profilliste oder servers.json hier ablegen oder eine Datei auswählen.	Arraste um arquivo TXT de perfis ou servers.json para cá ou escolha um arquivo.	設定の TXT ファイルか servers.json をドロップするか、ファイルを選択してください。	설정 TXT 파일이나 servers.json을 끌어 놓거나 파일을 선택하세요.
+chooseFile	选择配置文件	選擇設定檔	Choose file	Elegir archivo	Choisir un fichier	Datei auswählen	Escolher arquivo	ファイルを選択	파일 선택
+manual	手动添加	手動新增	Add manually	Añadir a mano	Ajout manuel	Manuell hinzufügen	Adicionar manualmente	手動で追加	직접 추가
+local	本机	本機	This PC	Este equipo	Ce PC	Dieser PC	Este computador	この PC	이 PC
+windowsLocal	Windows 本机	Windows 本機	Local Windows PC	Equipo Windows local	PC Windows local	Lokaler Windows-PC	PC Windows local	ローカル Windows PC	로컬 Windows PC
+displayName	显示名称	顯示名稱	Display name	Nombre para mostrar	Nom affiché	Anzeigename	Nome de exibição	表示名	표시 이름
+watchLocal	监控这台 Windows 电脑	監控這台 Windows 電腦	Monitor this Windows PC	Supervisar este equipo Windows	Surveiller ce PC Windows	Diesen Windows-PC überwachen	Monitorar este computador Windows	この Windows PC を監視	이 Windows PC 모니터링
+address	采集端地址	採集端位址	Collector address	Dirección del recolector	Adresse du collecteur	Adresse des Erfassungsdienstes	Endereço do coletor	収集サービスのアドレス	수집기 주소
+exampleAddress	例如 {0}	例如 {0}	For example, {0}	Por ejemplo, {0}	Par exemple, {0}	Zum Beispiel {0}	Por exemplo, {0}	例：{0}	예: {0}
+needsToken	采集端需要访问令牌	採集端需要存取權杖	Collector requires an access token	El recolector requiere un token de acceso	Le collecteur exige un jeton d’accès	Erfassungsdienst benötigt ein Zugriffstoken	O coletor exige um token de acesso	収集サービスにアクセストークンが必要	수집기에 액세스 토큰 필요
+token	访问令牌	存取權杖	Access token	Token de acceso	Jeton d’accès	Zugriffstoken	Token de acesso	アクセストークン	액세스 토큰
+remember	在此电脑免密登录	在這台電腦免密登入	Remember sign-in on this PC	Recordar el acceso en este equipo	Mémoriser la connexion sur ce PC	Anmeldung auf diesem PC merken	Lembrar o acesso neste computador	この PC にログイン情報を保存	이 PC에 로그인 정보 저장
+rememberHint	首次验证成功后保存令牌	首次驗證成功後儲存權杖	Save the token after successful verification	Guardar el token tras verificarlo	Enregistrer le jeton après vérification	Token nach erfolgreicher Prüfung speichern	Salvar o token após a verificação	認証に成功してからトークンを保存	인증 성공 후 토큰 저장
+legacy	兼容旧版采集端（通过 URL 发送令牌）	相容舊版採集端（透過 URL 傳送權杖）	Legacy collector (send token in URL)	Recolector antiguo (enviar el token en la URL)	Ancien collecteur (envoyer le jeton dans l’URL)	Älterer Dienst (Token über die URL senden)	Coletor antigo (enviar token pela URL)	旧版の収集サービス（URL でトークンを送信）	이전 수집기 호환(URL로 토큰 전송)
+ssh	SSH 主机	SSH 主機	SSH host	Host SSH	Hôte SSH	SSH-Host	Host SSH	SSH ホスト	SSH 호스트
+sshOptional	SSH 主机（可选，用于补充 GPU 进程指标）	SSH 主機（選用，用來補充 GPU 程序指標）	SSH host (optional, for GPU process metrics)	Host SSH (opcional, para métricas de procesos GPU)	Hôte SSH (facultatif, pour les mesures GPU par processus)	SSH-Host (optional für GPU-Prozessdaten)	Host SSH (opcional, para métricas de processos de GPU)	SSH ホスト（任意、プロセス別 GPU 指標を補完）	SSH 호스트(선택 사항, 프로세스별 GPU 지표 보완)
+cancel	取消	取消	Cancel	Cancelar	Annuler	Abbrechen	Cancelar	キャンセル	취소
+save	保存	儲存	Save	Guardar	Enregistrer	Speichern	Salvar	保存	저장
+delete	删除连接	刪除連線	Remove connection	Eliminar conexión	Supprimer la connexion	Verbindung entfernen	Remover conexão	接続を削除	연결 삭제
+confirmDelete	删除「{0}」的本地配置？	刪除「{0}」的本機設定？	Remove the local profile for “{0}”?	¿Eliminar el perfil local de «{0}»?	Supprimer le profil local de « {0} » ?	Lokales Profil für „{0}“ entfernen?	Remover o perfil local de “{0}”?	「{0}」のローカル設定を削除しますか？	‘{0}’의 로컬 설정을 삭제할까요?
+duplicateAddress	这个地址已经在服务器列表中。	這個位址已在伺服器清單中。	This address is already in the server list.	Esta dirección ya está en la lista.	Cette adresse figure déjà dans la liste.	Diese Adresse ist bereits in der Serverliste.	Este endereço já está na lista de servidores.	このアドレスはすでにサーバー一覧にあります。	서버 목록에 이미 있는 주소입니다.
+loadConfigError	本地配置读取失败：{0}	無法讀取本機設定：{0}	Could not read local settings: {0}	No se pudieron leer los ajustes locales: {0}	Lecture des paramètres locaux impossible : {0}	Lokale Einstellungen konnten nicht gelesen werden: {0}	Não foi possível ler as configurações locais: {0}	ローカル設定を読み込めません：{0}	로컬 설정을 읽을 수 없습니다: {0}
+replaceConfig	替换本地配置	取代本機設定	Replace local settings	Reemplazar ajustes locales	Remplacer les paramètres locaux	Lokale Einstellungen ersetzen	Substituir configurações locais	ローカル設定を置換	로컬 설정 교체
+confirmReplace	原配置无法解析。用当前列表替换这个文件？	無法讀取原設定。要用目前的清單取代檔案嗎？	The saved file could not be read. Replace it with the current list?	No se pudo leer el archivo guardado. ¿Reemplazarlo con la lista actual?	Le fichier enregistré est illisible. Le remplacer par la liste actuelle ?	Die gespeicherte Datei ist nicht lesbar. Durch die aktuelle Liste ersetzen?	O arquivo salvo não pôde ser lido. Substituí-lo pela lista atual?	保存済み設定を読み取れません。現在の一覧で置き換えますか？	저장된 설정을 읽을 수 없습니다. 현재 목록으로 교체할까요?
+saveError	保存配置失败	無法儲存設定	Could not save settings	No se pudieron guardar los ajustes	Enregistrement des paramètres impossible	Einstellungen konnten nicht gespeichert werden	Falha ao salvar as configurações	設定を保存できません	설정을 저장할 수 없음
+profilesFile	服务器配置	伺服器設定	Server profiles	Perfiles de servidor	Profils de serveur	Serverprofile	Perfis de servidor	サーバー設定	서버 설정
+allFiles	所有文件	所有檔案	All files	Todos los archivos	Tous les fichiers	Alle Dateien	Todos os arquivos	すべてのファイル	모든 파일
+textFile	文本配置	文字設定檔	Text profiles	Perfiles de texto	Profils texte	Textprofile	Perfis em texto	テキスト設定	텍스트 설정
+imported	已导入 {0} 台服务器	已匯入 {0} 台伺服器	Servers imported: {0}	Servidores importados: {0}	Serveurs importés : {0}	Importierte Server: {0}	Servidores importados: {0}	インポートしたサーバー：{0} 台	가져온 서버: {0}대
+duplicates	跳过 {0} 个重复地址	略過 {0} 個重複位址	Duplicates skipped: {0}	Duplicados omitidos: {0}	Doublons ignorés : {0}	Übersprungene Duplikate: {0}	Duplicados ignorados: {0}	重複のためスキップ：{0} 件	건너뛴 중복 주소: {0}개
+importError	导入失败	匯入失敗	Import failed	Error de importación	Échec de l’importation	Import fehlgeschlagen	Falha ao importar	インポート失敗	가져오기 실패
+exportList	导出服务器列表	匯出伺服器清單	Export server list	Exportar lista de servidores	Exporter la liste des serveurs	Serverliste exportieren	Exportar lista de servidores	サーバー一覧をエクスポート	서버 목록 내보내기
+exported	服务器列表已导出，文件不含令牌。	已匯出伺服器清單，檔案不含權杖。	Server list exported without access tokens.	Lista exportada sin tokens de acceso.	Liste exportée sans jetons d’accès.	Serverliste ohne Zugriffstoken exportiert.	Lista exportada sem tokens de acesso.	トークンを除いてサーバー一覧をエクスポートしました。	액세스 토큰을 제외한 서버 목록을 내보냈습니다.
+exportError	导出失败	匯出失敗	Export failed	Error de exportación	Échec de l’exportation	Export fehlgeschlagen	Falha ao exportar	エクスポート失敗	내보내기 실패
+reading	读取中	讀取中	Reading	Leyendo	Lecture	Wird gelesen	Lendo	読み取り中	읽는 중
+connecting	连接中	連線中	Connecting	Conectando	Connexion	Verbindungsaufbau	Conectando	接続中	연결 중
+paused	已暂停	已暫停	Paused	En pausa	En pause	Pausiert	Pausado	一時停止中	일시 정지됨
+stale	采样停滞	取樣停滯	No new samples	Sin muestras nuevas	Mesures figées	Keine neuen Messwerte	Sem novas amostras	更新が停止	새 샘플 없음
+live	实时	即時	Live	En vivo	En direct	Live	Ao vivo	ライブ	실시간
+authRequired	需要验证	需要驗證	Sign-in required	Acceso requerido	Connexion requise	Anmeldung nötig	Login necessário	認証が必要	인증 필요
+readFailed	读取失败	讀取失敗	Read failed	Error de lectura	Échec de lecture	Lesefehler	Falha na leitura	読み取り失敗	읽기 실패
+offline	离线	離線	Offline	Sin conexión	Hors ligne	Offline	Offline	オフライン	오프라인
+samplingPaused	采样已暂停	取樣已暫停	Sampling paused	Muestreo en pausa	Collecte en pause	Messung pausiert	Coleta pausada	サンプリングを一時停止中	샘플링 일시 정지
+resumeHint	点击继续以恢复采样。	點選繼續以恢復取樣。	Select Resume to start sampling again.	Selecciona Reanudar para volver a tomar muestras.	Sélectionnez Reprendre pour relancer la collecte.	Mit „Fortsetzen“ die Messung wieder starten.	Selecione Retomar para continuar a coleta.	「再開」でサンプリングを開始します。	재개를 선택하면 샘플링이 다시 시작됩니다.
+localUnavailable	暂时无法读取本机性能	暫時無法讀取本機效能	Local metrics unavailable	Métricas locales no disponibles	Mesures locales indisponibles	Lokale Messwerte nicht verfügbar	Métricas locais indisponíveis	ローカル指標を取得できません	로컬 성능 지표를 읽을 수 없음
+unavailable	暂时无法取得数据	暫時無法取得資料	Data unavailable	Datos no disponibles	Données indisponibles	Daten nicht verfügbar	Dados indisponíveis	データを取得できません	데이터를 가져올 수 없음
+readingLocal	正在读取本机性能	正在讀取本機效能	Reading local metrics	Leyendo métricas locales	Lecture des mesures locales	Lokale Messwerte werden gelesen	Lendo métricas locais	ローカル指標を読み取り中	로컬 성능 지표 읽는 중
+connectingCollector	正在连接采集端	正在連線到採集端	Connecting to collector	Conectando al recolector	Connexion au collecteur	Verbindung zum Erfassungsdienst	Conectando ao coletor	収集サービスに接続中	수집기에 연결 중
+retryIn	5 秒后自动重试。	5 秒後自動重試。	Retrying in 5 seconds.	Se reintentará en 5 segundos.	Nouvel essai dans 5 secondes.	Neuer Versuch in 5 Sekunden.	Nova tentativa em 5 segundos.	5 秒後に再試行します。	5초 후 다시 시도합니다.
+lastSample	上次采样 {0}	上次取樣 {0}	Last sample {0}	Última muestra {0}	Dernière mesure à {0}	Letzte Messung {0}	Última amostra às {0}	最終サンプル {0}	마지막 샘플 {0}
+waitingRetry	等待重试	等待重試	Waiting to retry	Esperando reintento	En attente d’un nouvel essai	Warten auf neuen Versuch	Aguardando nova tentativa	再試行待ち	재시도 대기 중
+uptime	运行 {0}	已執行 {0}	Uptime {0}	Tiempo activo {0}	En service depuis {0}	Laufzeit {0}	Em operação há {0}	稼働時間 {0}	가동 시간 {0}
+samplingMs	采样 {0} ms	取樣 {0} ms	Sample {0} ms	Muestreo {0} ms	Collecte {0} ms	Messung {0} ms	Coleta {0} ms	採取 {0} ms	샘플링 {0} ms
+responseMs	响应 {0} ms	回應 {0} ms	Response {0} ms	Respuesta {0} ms	Réponse {0} ms	Antwort {0} ms	Resposta {0} ms	応答 {0} ms	응답 {0} ms
+enterToken	输入访问令牌	輸入存取權杖	Enter access token	Introducir token de acceso	Saisir le jeton d’accès	Zugriffstoken eingeben	Inserir token de acesso	アクセストークンを入力	액세스 토큰 입력
+verifyHint	请输入搭建监控服务的人给你的监控口令。	請輸入架設監控服務的人提供的監控密碼。	Enter the monitoring passcode from the person who set up this collector.	Introduce la clave que te dio quien configuró el servicio de monitorización.	Saisissez le code fourni par la personne qui a configuré le service de surveillance.	Geben Sie den Code ein, den Sie von der Person erhalten haben, die den Überwachungsdienst eingerichtet hat.	Digite o código fornecido por quem configurou o serviço de monitoramento.	監視サービスを設定した人から受け取ったパスコードを入力してください。	모니터링 서비스를 설정한 사람에게 받은 암호를 입력하세요.
+tokenRejected	令牌未通过验证。请检查令牌或旧版兼容设置。	權杖驗證失敗。請檢查權杖或舊版相容設定。	Token rejected. Check the token and legacy collector settings.	Token rechazado. Revisa el token y la compatibilidad con el recolector antiguo.	Jeton refusé. Vérifiez le jeton et les paramètres de compatibilité.	Token abgelehnt. Token und Kompatibilitätseinstellungen prüfen.	Token recusado. Verifique o token e a compatibilidade com o coletor antigo.	認証に失敗しました。トークンと旧版互換設定を確認してください。	토큰이 거부되었습니다. 토큰과 이전 수집기 호환 설정을 확인하세요.
+saveTokenError	保存令牌失败	無法儲存權杖	Could not save token	No se pudo guardar el token	Enregistrement du jeton impossible	Token konnte nicht gespeichert werden	Falha ao salvar o token	トークンを保存できません	토큰을 저장할 수 없음
+rememberError	{0} 已连接，免密设置保存失败：{1}	{0} 已連線，無法儲存登入設定：{1}	Connected to {0}. Could not remember sign-in: {1}	Conexión con {0} establecida. No se pudo recordar el acceso: {1}	Connexion à {0} établie. Mémorisation impossible : {1}	Mit {0} verbunden. Anmeldung konnte nicht gespeichert werden: {1}	Conectado a {0}. Não foi possível salvar o acesso: {1}	{0} に接続しました。ログイン情報を保存できません：{1}	{0}에 연결했지만 로그인 정보를 저장할 수 없습니다: {1}
+localFailure	Windows 性能读取失败：{0}	無法讀取 Windows 效能：{0}	Could not read Windows metrics: {0}	Error al leer métricas de Windows: {0}	Lecture des mesures Windows impossible : {0}	Windows-Messwerte konnten nicht gelesen werden: {0}	Falha ao ler as métricas do Windows: {0}	Windows の指標を取得できません：{0}	Windows 성능 지표를 읽을 수 없습니다: {0}
+timeout	采集端响应超时。	採集端回應逾時。	The collector timed out.	El recolector tardó demasiado en responder.	Le collecteur n’a pas répondu à temps.	Zeitüberschreitung beim Erfassungsdienst.	O coletor demorou demais para responder.	収集サービスがタイムアウトしました。	수집기 응답 시간이 초과되었습니다.
+checkConnection	请检查采集端地址、网络连接和服务状态。	請檢查採集端位址、網路連線與服務狀態。	Check the collector address, network and service status.	Comprueba la dirección del recolector, la red y el estado del servicio.	Vérifiez l’adresse du collecteur, le réseau et l’état du service.	Dienstadresse, Netzwerkverbindung und Dienststatus prüfen.	Verifique o endereço do coletor, a rede e o estado do serviço.	収集サービスのアドレス、ネットワーク、稼働状況を確認してください。	수집기 주소, 네트워크 연결 및 서비스 상태를 확인하세요.
+badData	这个地址返回的数据格式与采集端不匹配。	這個位址傳回的資料格式與採集端不符。	This address did not return collector data.	Esta dirección no devolvió datos del recolector.	Cette adresse ne renvoie pas de données du collecteur.	Diese Adresse liefert keine gültigen Messdaten.	Este endereço não retornou dados do coletor.	このアドレスの応答は収集データ形式ではありません。	이 주소의 응답이 수집기 데이터 형식과 다릅니다.
+incomplete	暂未收到完整的采样数据。	尚未收到完整的取樣資料。	The sample is incomplete.	La muestra está incompleta.	La mesure est incomplète.	Die Messdaten sind unvollständig.	A amostra está incompleta.	サンプルデータが不完全です。	샘플 데이터가 불완전합니다.
+httpError	采集端返回 HTTP {0}。	採集端傳回 HTTP {0}。	The collector returned HTTP {0}.	El recolector devolvió HTTP {0}.	Le collecteur a renvoyé HTTP {0}.	Der Dienst meldet HTTP {0}.	O coletor retornou HTTP {0}.	収集サービスが HTTP {0} を返しました。	수집기가 HTTP {0}을 반환했습니다.
+windowsMemory	Windows 无法读取物理内存。	Windows 無法讀取實體記憶體。	Windows could not read physical memory usage.	Windows no pudo leer el uso de memoria física.	Windows ne peut pas lire l’utilisation de la mémoire physique.	Windows kann die physische Speicherauslastung nicht lesen.	O Windows não conseguiu ler o uso de memória física.	Windows の物理メモリ使用量を取得できません。	Windows에서 물리 메모리 사용량을 읽을 수 없습니다.
+windowsCpu	Windows 无法读取 CPU 计数器。	Windows 無法讀取 CPU 計數器。	Windows could not read CPU counters.	Windows no pudo leer los contadores de CPU.	Windows ne peut pas lire les compteurs CPU.	Windows kann die CPU-Zähler nicht lesen.	O Windows não conseguiu ler os contadores de CPU.	Windows の CPU カウンターを読み取れません。	Windows에서 CPU 카운터를 읽을 수 없습니다.
+windowsProcesses	Windows 无法读取进程列表。	Windows 無法讀取程序清單。	Windows could not read the process list.	Windows no pudo leer la lista de procesos.	Windows ne peut pas lire la liste des processus.	Windows kann die Prozessliste nicht lesen.	O Windows não conseguiu ler a lista de processos.	Windows のプロセス一覧を取得できません。	Windows에서 프로세스 목록을 읽을 수 없습니다.
+daysHours	{0} 天 {1} 小时	{0} 天 {1} 小時	{0} d {1} h	{0} d {1} h	{0} j {1} h	{0} T {1} Std.	{0} d {1} h	{0}日 {1}時間	{0}일 {1}시간
+hoursMins	{0} 小时 {1} 分	{0} 小時 {1} 分	{0} h {1} min	{0} h {1} min	{0} h {1} min	{0} Std. {1} Min.	{0} h {1} min	{0}時間 {1}分	{0}시간 {1}분
+minutes	{0} 分	{0} 分	{0} min	{0} min	{0} min	{0} Min.	{0} min	{0}分	{0}분
+seconds	{0} 秒	{0} 秒	{0} s	{0} s	{0} s	{0} Sek.	{0} s	{0}秒	{0}초
+gpuMonitor	GPU 监控	GPU 監控	GPU monitor	Monitor de GPU	Suivi GPU	GPU-Monitor	Monitor de GPU	GPU モニター	GPU 모니터
+utilization	利用率	使用率	Utilization	Utilización	Utilisation	Auslastung	Utilização	使用率	사용률
+compute	计算	運算	Compute	Cómputo	Calcul	Rechenlast	Cálculo	演算	연산
+vramRatio	显存占比	顯示記憶體使用率	VRAM usage	Uso de VRAM	Usage VRAM	VRAM-Anteil	Uso de VRAM	VRAM 使用率	VRAM 사용률
+last60	最近 60 秒	最近 60 秒	Last 60 s	Últimos 60 s	Dernières 60 s	Letzte 60 s	Últimos 60 s	直近 60 秒	최근 60초
+latest	最新采样	最新取樣	Latest sample	Última muestra	Dernière mesure	Letzte Messung	Última amostra	最新サンプル	최신 샘플
+vramUsed	显存用量	顯示記憶體用量	VRAM used	VRAM usada	VRAM utilisée	VRAM-Belegung	VRAM usada	VRAM 使用量	VRAM 사용량
+temperature	温度	溫度	Temperature	Temperatura	Température	Temperatur	Temperatura	温度	온도
+power	功耗	功耗	Power	Potencia	Puissance	Leistung	Potência	消費電力	소비 전력
+computeProcs	计算进程	運算程序	Compute processes	Procesos de cálculo	Processus de calcul	Rechenprozesse	Processos de cálculo	演算プロセス	연산 프로세스
+cores	核心分布	核心分布	CPU cores	Núcleos CPU	Cœurs CPU	CPU-Kerne	Núcleos da CPU	コア別表示	코어별 보기
+systemResources	系统资源	系統資源	System resources	Recursos del sistema	Ressources système	Systemressourcen	Recursos do sistema	システムリソース	시스템 리소스
+cpuUsage	CPU 利用率	CPU 使用率	CPU usage	Uso de CPU	Utilisation CPU	CPU-Auslastung	Uso de CPU	CPU 使用率	CPU 사용률
+systemMemory	系统内存	系統記憶體	System memory	Memoria del sistema	Mémoire système	Arbeitsspeicher	Memória do sistema	システムメモリ	시스템 메모리
+netRate	网络吞吐	網路吞吐量	Network throughput	Tráfico de red	Débit réseau	Netzwerkdurchsatz	Tráfego de rede	ネットワーク転送量	네트워크 전송률
+logicalCores	{0} 个逻辑核心	{0} 個邏輯核心	Logical cores: {0}	Núcleos lógicos: {0}	Cœurs logiques : {0}	Logische Kerne: {0}	Núcleos lógicos: {0}	論理コア数：{0}	논리 코어: {0}개
+load	负载 {0}	負載 {0}	Load {0}	Carga {0}	Charge {0}	Last {0}	Carga {0}	負荷 {0}	부하 {0}
+gpuDisabled	GPU 采集已关闭	GPU 採集已關閉	GPU monitoring is disabled	Monitorización de GPU desactivada	Suivi GPU désactivé	GPU-Erfassung deaktiviert	Monitoramento de GPU desativado	GPU の収集は無効です	GPU 수집 꺼짐
+gpuPending	正在读取 GPU 数据…	正在讀取 GPU 資料…	Reading GPU data…	Leyendo datos de GPU…	Lecture des données GPU…	GPU-Daten werden gelesen…	Lendo dados da GPU…	GPU データを読み取り中…	GPU 데이터 읽는 중…
+gpuUnavailable	GPU 数据暂不可用，请检查 NVIDIA 驱动。	GPU 資料暫時無法使用，請檢查 NVIDIA 驅動程式。	GPU data unavailable. Check the NVIDIA driver.	Datos de GPU no disponibles. Comprueba el controlador NVIDIA.	Données GPU indisponibles. Vérifiez le pilote NVIDIA.	GPU-Daten nicht verfügbar. NVIDIA-Treiber prüfen.	Dados de GPU indisponíveis. Verifique o driver NVIDIA.	GPU データを取得できません。NVIDIA ドライバーを確認してください。	GPU 데이터를 가져올 수 없습니다. NVIDIA 드라이버를 확인하세요.
+noGpu	未检测到可用的 NVIDIA GPU	未偵測到可用的 NVIDIA GPU	No NVIDIA GPU detected	No se ha detectado ninguna GPU NVIDIA	Aucun GPU NVIDIA détecté	Keine NVIDIA-GPU erkannt	Nenhuma GPU NVIDIA detectada	利用可能な NVIDIA GPU が見つかりません	사용 가능한 NVIDIA GPU 없음
+unknownUtil	利用率未知	使用率未知	Utilization unknown	Uso desconocido	Utilisation inconnue	Auslastung unbekannt	Utilização desconhecida	使用率不明	사용률 알 수 없음
+computing	计算中	運算中	Computing	En cálculo	Calcul en cours	Rechnet	Calculando	演算中	연산 중
+memoryInUse	显存占用	顯示記憶體使用中	VRAM in use	VRAM en uso	VRAM occupée	VRAM belegt	VRAM em uso	VRAM 使用中	VRAM 사용 중
+idle	空闲	閒置	Idle	Inactiva	Inactif	Leerlauf	Ociosa	アイドル	유휴
+noCompute	暂无计算负载	目前無運算負載	No compute load	Sin carga de cálculo	Aucune charge de calcul	Keine Rechenlast	Sem carga de cálculo	演算負荷なし	연산 부하 없음
+users	用户占用	使用者用量	User usage	Usuarios	Utilisateurs	Benutzer	Usuários	ユーザー別	사용자별
+processes	实验进程	實驗程序	Processes	Procesos	Processus	Prozesse	Processos	実験プロセス	실험 프로세스
+findUser	搜索用户	搜尋使用者	Find user	Buscar usuario	Chercher un nom	Nutzer suchen	Buscar usuário	ユーザー検索	사용자 검색
+findJob	搜索进程	搜尋程序	Find process	Buscar proceso	Chercher un PID	Prozess suchen	Buscar processo	プロセス検索	프로세스 검색
+findUserHint	按用户名搜索	依使用者名稱搜尋	Search by username	Buscar por nombre de usuario	Rechercher par nom d’utilisateur	Nach Benutzername suchen	Pesquisar por nome de usuário	ユーザー名で検索	사용자 이름으로 검색
+findJobHint	按 PID、用户或命令搜索	依 PID、使用者或指令搜尋	Search by PID, user or command	Buscar por PID, usuario o comando	Rechercher par PID, utilisateur ou commande	Nach PID, Benutzer oder Befehl suchen	Pesquisar por PID, usuário ou comando	PID、ユーザー、コマンドで検索	PID, 사용자 또는 명령으로 검색
+backUsers	返回用户占用	返回使用者用量	Back to user usage	Volver a usuarios	Revenir aux utilisateurs	Zurück zur Benutzeransicht	Voltar aos usuários	ユーザー別表示に戻る	사용자별 보기로 돌아가기
+allUsers	全部用户	所有使用者	All users	Todos los usuarios	Tous les utilisateurs	Alle Benutzer	Todos os usuários	全ユーザー	전체 사용자
+unknownUser	未知用户	未知使用者	Unknown user	Usuario desconocido	Utilisateur inconnu	Unbekannter Benutzer	Usuário desconhecido	不明なユーザー	알 수 없는 사용자
+unknownProgram	未知程序	未知程式	Unknown program	Programa desconocido	Programme inconnu	Unbekanntes Programm	Programa desconhecido	不明なプログラム	알 수 없는 프로그램
+previous	上一页	上一頁	Previous	Anterior	Précédent	Zurück	Anterior	前へ	이전
+next	下一页	下一頁	Next	Siguiente	Suivant	Weiter	Próximo	次へ	다음
+user	用户	使用者	User	Usuario	Utilisateur	Benutzer	Usuário	ユーザー	사용자
+jobPid	实验 / PID	實驗 / PID	Job / PID	Tarea / PID	Tâche / PID	Job / PID	Tarefa / PID	実験 / PID	실험 / PID
+gpuTotal	GPU 合计	GPU 合計	GPU total	GPU total	GPU total	GPU gesamt	GPU total	GPU 合計	GPU 합계
+gpuCompute	GPU 计算	GPU 運算	GPU SM	GPU SM	GPU SM	GPU SM	GPU SM	GPU 演算	GPU 연산
+vram	显存	顯示記憶體	VRAM	VRAM	VRAM	VRAM	VRAM	VRAM	VRAM
+ram	内存	記憶體	RAM	RAM	RAM	RAM	RAM	メモリ	메모리
+gpuCard	GPU 卡	GPU 卡	GPU ID	ID GPU	ID GPU	GPU-ID	ID da GPU	GPU 番号	GPU 번호
+procCount	进程数	程序數	PIDs	PID	PID	PIDs	PIDs	PID 数	PID 수
+elapsed	运行时间	執行時間	Elapsed	Duración	Durée	Laufzeit	Duração	経過時間	실행 시간
+userHint	点击用户查看实验进程	點選使用者以查看實驗程序	Select a user to see their processes	Selecciona un usuario para ver sus procesos	Sélectionnez un utilisateur pour voir ses processus	Benutzer auswählen, um dessen Prozesse zu sehen	Selecione um usuário para ver seus processos	ユーザーを選択して実験プロセスを表示	사용자를 선택해 실험 프로세스 보기
+jobHint	点击实验名查看完整命令	點選實驗名稱以查看完整指令	Select a process to see its full command	Selecciona un proceso para ver el comando completo	Sélectionnez un processus pour voir sa commande complète	Prozess auswählen, um den vollständigen Befehl zu sehen	Selecione um processo para ver o comando completo	プロセスを選択してコマンド全体を表示	프로세스를 선택해 전체 명령 보기
+sumHint	各进程 GPU 计算活跃度（SM）之和，并发或跨卡时可超过 100%	各程序 GPU 運算活躍度（SM）總和，並行或跨卡時可超過 100%	Sum of GPU SM activity. Concurrent processes or multiple GPUs can exceed 100%.	Suma de actividad SM. Con procesos simultáneos o varias GPU puede superar el 100 %.	Somme de l’activité des SM. Plusieurs processus ou GPU peuvent dépasser 100 %.	Summe der SM-Aktivität. Parallele Prozesse oder mehrere GPUs können 100 % überschreiten.	Soma da atividade dos SMs. Processos simultâneos ou várias GPUs podem ultrapassar 100%.	GPU の SM 使用率の合計。同時実行や複数 GPU では 100% を超える場合があります。	GPU SM 활성도의 합계로, 동시 실행이나 여러 GPU 사용 시 100%를 넘을 수 있습니다.
+smHint	此 PID 在这张卡上的 GPU 计算活跃度（SM）	此 PID 在這張卡上的 GPU 運算活躍度（SM）	GPU SM activity for this PID on this card	Actividad SM de este PID en esta GPU	Activité des SM pour ce PID sur ce GPU	SM-Aktivität dieser PID auf dieser GPU	Atividade dos SMs deste PID nesta GPU	この GPU における当該 PID の SM 使用率	이 GPU에서 해당 PID의 SM 활성도
+vramHint	已分配的 GPU 显存	已配置的 GPU 顯示記憶體	Allocated GPU memory	Memoria GPU asignada	Mémoire GPU allouée	Belegter GPU-Speicher	Memória de GPU alocada	割り当て済み GPU メモリ	할당된 GPU 메모리
+cpuHint	单个逻辑核心为 100%，多个核心可超过 100%	一個邏輯核心為 100%，多核心可超過 100%	One logical core is 100%. Multiple cores can exceed 100%.	Un núcleo lógico equivale al 100 %. Varios pueden superar ese valor.	Un cœur logique vaut 100 %. Plusieurs cœurs peuvent dépasser ce seuil.	Ein logischer Kern entspricht 100 %. Mehrere Kerne können darüber liegen.	Um núcleo lógico equivale a 100%. Vários núcleos podem superar esse valor.	論理コア 1 個を 100% とし、複数コアでは 100% を超えます。	논리 코어 하나가 100%이며 여러 코어 사용 시 100%를 넘을 수 있습니다.
+rssHint	按 PID 去重的常驻内存（RSS），共享页可能重复计入	依 PID 去重的常駐記憶體（RSS），共享頁面可能重複計入	Resident memory (RSS), counted once per PID. Shared pages may be counted more than once.	Memoria residente (RSS), una vez por PID. Las páginas compartidas pueden contarse varias veces.	Mémoire résidente (RSS) par PID distinct. Les pages partagées peuvent être comptées plusieurs fois.	Residenter Speicher (RSS) je PID. Gemeinsam genutzte Seiten können mehrfach zählen.	Memória residente (RSS) por PID distinto. Páginas compartilhadas podem ser contadas mais de uma vez.	PID 単位の常駐メモリ（RSS）。共有ページは重複して集計されることがあります。	PID별 상주 메모리(RSS)로, 공유 페이지는 중복 집계될 수 있습니다.
+cardHint	物理 GPU 编号	實體 GPU 編號	Physical GPU index	Índice físico de la GPU	Indice physique du GPU	Physischer GPU-Index	Índice físico da GPU	物理 GPU 番号	물리 GPU 번호
+pidHint	独立 PID 数量	不同 PID 的數量	Number of distinct PIDs	Número de PID distintos	Nombre de PID distincts	Anzahl verschiedener PIDs	Número de PIDs distintos	異なる PID の数	고유 PID 수
+elapsedHint	进程已经运行的时间	程序已執行的時間	Time since this process started	Tiempo desde el inicio del proceso	Temps écoulé depuis le démarrage du processus	Zeit seit Prozessstart	Tempo desde o início do processo	プロセス開始からの経過時間	프로세스 시작 후 경과 시간
+usersCount	{0} 人	{0} 人	Users: {0}	Usuarios: {0}	Util. : {0}	Nutzer: {0}	Usuários: {0}	{0} 人	{0}명
+jobsCount	{0} 个进程	{0} 個程序	Processes: {0}	Procesos: {0}	Processus : {0}	Prozesse: {0}	Processos: {0}	{0} 件	프로세스 {0}개
+quantity	{0} 个	{0} 個	{0}	{0}	{0}	{0}	{0}	{0} 件	{0}개
+noMatch	没有匹配项	沒有相符項目	No matches	Sin coincidencias	Aucun résultat	Keine Treffer	Nenhum resultado	一致する項目がありません	검색 결과 없음
+noUserJobs	该用户当前没有可见的实验进程	這位使用者目前沒有可見的實驗程序	No visible processes for this user	Este usuario no tiene procesos visibles	Aucun processus visible pour cet utilisateur	Keine sichtbaren Prozesse für diesen Benutzer	Nenhum processo visível para este usuário	このユーザーの実験プロセスは表示されていません	이 사용자의 실험 프로세스가 없습니다
+noJobs	当前没有可见的实验进程	目前沒有可見的實驗程序	No experiment processes visible	No hay procesos de experimentos visibles	Aucun processus d’expérience visible	Keine Experimentprozesse sichtbar	Nenhum processo de experimento visível	表示できる実験プロセスはありません	표시할 실험 프로세스가 없습니다
+noContext	没有 GPU 计算上下文	沒有 GPU 運算內容	No GPU compute context	Sin contexto de cómputo GPU	Aucun contexte de calcul GPU	Kein GPU-Rechenkontext	Sem contexto de computação de GPU	GPU 演算コンテキストなし	GPU 연산 컨텍스트 없음
+noSm	数据源未报告完整的进程 SM 活跃度	資料來源未回報完整的程序 SM 活躍度	The source did not report complete per-process SM activity.	El origen no informó de toda la actividad SM por proceso.	La source ne fournit pas toute l’activité des SM par processus.	Die Quelle meldet keine vollständigen SM-Daten je Prozess.	A fonte não informou toda a atividade dos SMs por processo.	プロセス別の SM 使用率データが揃っていません。	수집된 프로세스별 SM 활성도 정보가 불완전합니다.
+ramShare	占主存 {0}	佔系統記憶體 {0}	{0} of system RAM	{0} de la RAM del sistema	{0} de la RAM système	{0} des Arbeitsspeichers	{0} da RAM do sistema	システムメモリの {0}	시스템 메모리의 {0}
+bandwidth	显存读写活跃度 {0}	顯示記憶體讀寫活躍度 {0}	VRAM read/write activity {0}	Actividad de lectura/escritura de VRAM {0}	Activité de lecture/écriture VRAM {0}	VRAM-Lese-/Schreibaktivität {0}	Atividade de leitura/gravação da VRAM {0}	VRAM 読み書き使用率 {0}	VRAM 읽기/쓰기 활성도 {0}
+driverNoSm	驱动未报告该进程的 SM 活跃度	驅動程式未回報此程序的 SM 活躍度	Driver did not report SM activity for this process	El controlador no informó de actividad SM para este proceso	Le pilote ne fournit pas l’activité des SM pour ce processus	Treiber meldet keine SM-Aktivität für diesen Prozess	O driver não informou a atividade dos SMs deste processo	ドライバーがこのプロセスの SM 使用率を報告していません	드라이버가 이 프로세스의 SM 활성도를 제공하지 않았습니다
+sshReading	正在通过 SSH 读取 GPU 进程指标	正在透過 SSH 讀取 GPU 程序指標	Reading GPU process metrics over SSH	Leyendo métricas de procesos GPU por SSH	Lecture des mesures GPU par processus via SSH	GPU-Prozessdaten werden über SSH gelesen	Lendo métricas de processos de GPU via SSH	SSH で GPU プロセス指標を取得中	SSH로 GPU 프로세스 지표를 읽는 중
+sshNoData	SSH 或驱动暂未返回逐进程指标	SSH 或驅動程式尚未傳回個別程序指標	SSH or the driver has not returned process metrics	SSH o el controlador aún no ha devuelto métricas de procesos	SSH ou le pilote n’a pas encore fourni de mesures par processus	SSH oder Treiber liefert noch keine Prozessdaten	O SSH ou o driver ainda não retornou métricas por processo	SSH またはドライバーからプロセス指標を取得できていません	SSH 또는 드라이버에서 프로세스 지표를 아직 받지 못했습니다
+invalidSsh	SSH 主机可填写主机别名、IP 或 用户@主机。	SSH 主機可填寫別名、IP 或 使用者@主機。	Enter an SSH alias, IP address or user@host.	Introduce un alias SSH, una IP o usuario@host.	Indiquez un alias SSH, une adresse IP ou utilisateur@hôte.	SSH-Alias, IP-Adresse oder Benutzer@Host eingeben.	Insira um alias SSH, um IP ou usuário@host.	SSH の別名、IP アドレス、または ユーザー@ホスト を入力してください。	SSH 별칭, IP 주소 또는 사용자@호스트를 입력하세요.
+invalidName	名称限 96 个字符，且须为单行。	名稱限 96 個字元，且須為單行。	Use a single-line name of up to 96 characters.	Usa un nombre de una línea y hasta 96 caracteres.	Saisissez un nom d’une seule ligne de 96 caractères maximum.	Einzeiligen Namen mit höchstens 96 Zeichen eingeben.	Use um nome de uma linha com até 96 caracteres.	名前は 96 文字以内の 1 行で入力してください。	이름은 한 줄로 96자 이내로 입력하세요.
+invalidAddress	请输入完整的 http:// 或 https:// 地址，仅包含主机和端口。	請輸入完整的 http:// 或 https:// 位址，僅包含主機與連接埠。	Enter an http:// or https:// address with only a host and optional port.	Introduce una dirección http:// o https:// solo con host y puerto opcional.	Indiquez une adresse http:// ou https:// avec uniquement l’hôte et un port facultatif.	Eine http://- oder https://-Adresse mit Host und optionalem Port eingeben.	Insira um endereço http:// ou https:// apenas com host e porta opcional.	http:// または https:// の後にホストと必要に応じてポートを入力してください。	http:// 또는 https:// 주소에는 호스트와 선택적 포트만 입력하세요.
+invalidToken	令牌格式无效。	權杖格式無效。	Invalid token format.	Formato de token no válido.	Format de jeton invalide.	Ungültiges Tokenformat.	Formato de token inválido.	トークンの形式が正しくありません。	잘못된 토큰 형식입니다.
+fileLarge	配置文件超过 4 MiB。	設定檔超過 4 MiB。	The settings file exceeds 4 MiB.	El archivo de configuración supera los 4 MiB.	Le fichier de configuration dépasse 4 MiB.	Die Konfigurationsdatei ist größer als 4 MiB.	O arquivo de configuração excede 4 MiB.	設定ファイルが 4 MiB を超えています。	설정 파일이 4 MiB를 초과합니다.
+missingServers	配置中缺少服务器列表。	設定中缺少伺服器清單。	The settings file is missing its server list.	Falta la lista de servidores en el archivo.	La liste des serveurs manque dans le fichier.	Die Serverliste fehlt in der Konfiguration.	A lista de servidores está ausente no arquivo.	設定にサーバー一覧がありません。	설정에 서버 목록이 없습니다.
+invalidConfig	本地配置版本或格式无效。	本機設定版本或格式無效。	Invalid settings version or format.	Versión o formato de configuración no válido.	Version ou format de configuration invalide.	Ungültige Konfigurationsversion oder ungültiges Format.	Versão ou formato de configuração inválido.	設定のバージョンまたは形式が正しくありません。	설정 버전 또는 형식이 올바르지 않습니다.
+emptyEntry	配置含有空条目。	設定含有空白項目。	The settings contain an empty entry.	La configuración contiene una entrada vacía.	La configuration contient une entrée vide.	Die Konfiguration enthält einen leeren Eintrag.	A configuração contém uma entrada vazia.	設定に空の項目があります。	설정에 빈 항목이 있습니다.
+duplicateConfig	本地配置含有重复地址。	本機設定含有重複位址。	Duplicate addresses in local settings.	Hay direcciones duplicadas en los ajustes locales.	Adresses en double dans la configuration locale.	Doppelte Adressen in den lokalen Einstellungen.	Há endereços duplicados nas configurações locais.	ローカル設定に重複したアドレスがあります。	로컬 설정에 중복 주소가 있습니다.
+legacyReadError	无法读取旧版服务器列表。	無法讀取舊版伺服器清單。	Could not read the legacy server list.	No se pudo leer la lista de servidores antigua.	Lecture de l’ancienne liste de serveurs impossible.	Alte Serverliste konnte nicht gelesen werden.	Não foi possível ler a lista antiga de servidores.	旧版のサーバー一覧を読み取れません。	이전 서버 목록을 읽을 수 없습니다.
+missingHostPort	旧版配置缺少 Host 或 Port。	舊版設定缺少 Host 或 Port。	Host or Port is missing in the legacy profile.	Falta Host o Port en el perfil antiguo.	Host ou Port manque dans l’ancien profil.	Host oder Port fehlt im alten Profil.	Falta Host ou Port no perfil antigo.	旧版設定に Host または Port がありません。	이전 설정에 Host 또는 Port가 없습니다.
+invalidLine	请检查配置第 {0} 行。	請檢查設定第 {0} 行。	Check line {0} of the settings file.	Comprueba la línea {0} del archivo.	Vérifiez la ligne {0} du fichier.	Zeile {0} der Konfigurationsdatei prüfen.	Verifique a linha {0} do arquivo.	設定ファイルの {0} 行目を確認してください。	설정 파일의 {0}번째 줄을 확인하세요.
+invalidAuth	Auth 可填 token 或 none。	Auth 可填 token 或 none。	Set Auth to token or none.	Auth debe ser token o none.	Auth doit valoir token ou none.	Auth muss token oder none sein.	Defina Auth como token ou none.	Auth には token または none を指定してください。	Auth는 token 또는 none이어야 합니다.
+invalidLegacy	Legacy 可填 true 或 false。	Legacy 可填 true 或 false。	Set Legacy to true or false.	Legacy debe ser true o false.	Legacy doit valoir true ou false.	Legacy muss true oder false sein.	Defina Legacy como true ou false.	Legacy には true または false を指定してください。	Legacy는 true 또는 false여야 합니다.
+unknownSetting	未知配置项：{0}	未知設定項目：{0}	Unknown setting: {0}	Ajuste desconocido: {0}	Paramètre inconnu : {0}	Unbekannte Einstellung: {0}	Configuração desconhecida: {0}	不明な設定項目：{0}	알 수 없는 설정 항목: {0}
+noEntries	文件中没有服务器条目。	檔案中沒有伺服器項目。	No server entries in this file.	El archivo no contiene servidores.	Ce fichier ne contient aucun serveur.	Diese Datei enthält keine Servereinträge.	Este arquivo não contém servidores.	ファイルにサーバー項目がありません。	파일에 서버 항목이 없습니다.
